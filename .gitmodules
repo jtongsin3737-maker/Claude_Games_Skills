@@ -1,0 +1,3 @@
+[submodule "plinkfx"]
+	path = plinkfx
+	url = https://github.com/maximilianfeix/plinkfx.git
